@@ -1,6 +1,6 @@
 # Support
 
-Mind Seed Systems does not currently offer a public service-level agreement,
+TrioSeed does not currently offer a public service-level agreement,
 warranty, paid support, or general compatibility guarantee.
 
 For a non-sensitive problem with a public repository, open an issue in that

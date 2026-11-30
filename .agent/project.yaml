@@ -1,7 +1,7 @@
 schema_version: 1
 project:
   id: github:mind-seed-systems/.github
-  name: Mind Seed Systems public organization metadata
+  name: TrioSeed public organization metadata
   type: documentation
 repository:
   host: github
@@ -11,7 +11,7 @@ repository:
   canonical_remote: origin
 organization:
   id: github:mind-seed-systems
-  name: Mind Seed Systems
+  name: TrioSeed
 ownership:
   class: user-owned
   basis: Owner-authorized bootstrap and repository owner namespace

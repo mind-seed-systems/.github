@@ -1,6 +1,6 @@
 # Governance
 
-Mind Seed Systems maintainers govern the organization's public repositories and
+TrioSeed maintainers govern the organization's public repositories and
 published metadata.
 
 ## Public changes

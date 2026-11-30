@@ -1,6 +1,6 @@
 {
-  "name": "Mind Seed repository hygiene",
-  "description": "Read-only whitespace and tracked-JSON validation for a Mind Seed repository.",
+  "name": "TrioSeed repository hygiene",
+  "description": "Read-only whitespace and tracked-JSON validation for a TrioSeed repository.",
   "iconName": "check-circle",
   "categories": [
     "Automation"

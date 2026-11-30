@@ -1,10 +1,15 @@
-# Mind Seed Systems
+# TrioSeed
 
-Mind Seed Systems researches and builds local-first AI systems with an emphasis
-on user control, privacy, and careful validation.
+TrioSeed builds software systems and applications with an emphasis on user
+control, privacy, and careful validation.
 
-The work is experimental and primarily private. A repository's existence does
-not imply that a product, service, or public release is available.
+Mind-Seed, Mind-Seed OS and Orin retain their names. FormaSeed is the name of
+our generalized operations platform, with StoneOps as its stone-focused
+application.
+
+The umbrella domain is `trioseed.com`. The [public naming reference](https://github.com/mind-seed-systems/.github/blob/main/BRAND.md)
+records the brand hierarchy and intended addresses. Naming a project does not
+mean that a supported product or public service is available.
 
 ## Public information
 
