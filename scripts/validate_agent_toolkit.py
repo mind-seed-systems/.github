@@ -99,7 +99,7 @@ def validate(root):
                          default_branch='main', canonical_remote='origin'), 'repository identity drift')
     identity = 'github:mind-seed-systems/.github'
     require(project['project']['id'] == identity, 'project identity drift')
-    require(project['organization'] == {'id': 'github:mind-seed-systems', 'name': 'Mind Seed Systems'},
+    require(project['organization'] == {'id': 'github:mind-seed-systems', 'name': 'TrioSeed'},
             'organization identity drift')
     require(project['ownership']['class'] == 'user-owned', 'ownership classification drift')
     require(project['agent'] == dict(instructions='AGENTS.md', canonical_skills='skills/',

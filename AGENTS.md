@@ -3,9 +3,10 @@
 ## Identity and authority
 
 This is `mind-seed-systems/.github`, the public organization-metadata repository
-for Mind Seed Systems. Its local project identity is
+for TrioSeed. Its local project identity is
 `github:mind-seed-systems/.github`; this is not an external registry ID.
-Read `.agent/project.yaml` for stable discovery metadata.
+Read `.agent/project.yaml` for stable discovery metadata. Public names follow
+[BRAND.md](BRAND.md); a brand change alone does not rename technical identifiers.
 
 [GOVERNANCE.md](GOVERNANCE.md) governs public-information boundaries and
 maintainer review. [CONTRIBUTING.md](CONTRIBUTING.md) governs contributions;

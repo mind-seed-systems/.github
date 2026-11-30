@@ -1,14 +1,17 @@
-# Mind Seed Systems organization metadata
+# TrioSeed organization metadata
 
 This public repository contains non-sensitive GitHub organization metadata and
-community-health files for Mind Seed Systems.
+community-health files for TrioSeed.
 
-Mind Seed Systems researches and builds local-first AI systems. The work is
-experimental, and most project development is private.
+TrioSeed is the umbrella brand for software systems and applications, including
+the Mind-Seed project. Product names and the intended address hierarchy are
+recorded in [BRAND.md](BRAND.md). The actual GitHub namespace remains
+`mind-seed-systems` until a native organization rename is verified.
 
 Public resources:
 
 - [Organization profile](profile/README.md)
+- [Brand and naming reference](BRAND.md)
 - [Contributing](CONTRIBUTING.md)
 - [Security reporting](SECURITY.md)
 - [Support](SUPPORT.md)

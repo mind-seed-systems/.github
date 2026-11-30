@@ -1,4 +1,4 @@
-# Contributing to Mind Seed Systems
+# Contributing to TrioSeed
 
 Thank you for taking the time to contribute.
 
