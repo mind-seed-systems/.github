@@ -13,11 +13,12 @@ and address plan used by this organization's metadata.
 | **Mind-Seed OS** | Operating-system project; its name is retained |
 | **Orin** | Retains its existing name within the Mind-Seed work |
 | **FormaSeed** | Generalized operations platform for applications across industries |
-| **StoneOps** | Stone-focused application within FormaSeed; its name is retained |
+| **Stone** | Stone-focused application within FormaSeed |
 | **Real estate** | Industry application within FormaSeed, with the Slovak offering at the country path below |
 
 Use **TrioSeed** and **FormaSeed** exactly, without spaces or hyphens. The
-previous Ordinis name is retired for future product branding. Historical
+previous Ordinis name is retired for future product branding. **Stone**
+supersedes StoneOps as the public name of the stone product. Historical
 references and existing technical identifiers keep their meaning until their
 own migrations are verified.
 
@@ -28,7 +29,7 @@ own migrations are verified.
 | `trioseed.com` | TrioSeed umbrella domain | Purchase reported by the owner on 2026-11-30 |
 | `formaseed.com` | FormaSeed domain | Approved name and domain; purchase is not established by this record |
 | `www.formaseed.com` | FormaSeed umbrella website | Approved address |
-| `stoneops.formaseed.com` | StoneOps website or application | Approved address |
+| `stone.formaseed.com` | Stone website or application | Approved address |
 | `https://realestate.formaseed.com/slovakia` | Slovak real-estate offering | Approved address; `slovakia` is a URL path |
 
 These are naming decisions. They do not establish a live website, configured
